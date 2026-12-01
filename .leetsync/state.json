@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796101032074,
+  "updatedAt": 1796101035224,
   "devices": {
     "856175f6-00d2-4124-8c09-daff8a58a46e": {
-      "lastSeen": 1796101030968
+      "lastSeen": 1796101030972
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Binary Search"
       ],
       "title": "Search in Rotated Sorted Array",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "44": {
       "attempts": 3,
@@ -45,7 +45,7 @@
         "Recursion"
       ],
       "title": "Wildcard Matching",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "45": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Greedy"
       ],
       "title": "Jump Game II",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "72": {
       "attempts": 1,
@@ -84,7 +84,7 @@
         "Dynamic Programming"
       ],
       "title": "Edit Distance",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "78": {
       "attempts": 1,
@@ -104,7 +104,7 @@
         "Bit Manipulation"
       ],
       "title": "Subsets",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "104": {
       "attempts": 1,
@@ -125,7 +125,7 @@
         "Binary Tree"
       ],
       "title": "Maximum Depth of Binary Tree",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "115": {
       "attempts": 1,
@@ -144,7 +144,7 @@
         "Dynamic Programming"
       ],
       "title": "Distinct Subsequences",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "128": {
       "attempts": 2,
@@ -164,7 +164,7 @@
         "Union-Find"
       ],
       "title": "Longest Consecutive Sequence",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "215": {
       "attempts": 1,
@@ -186,7 +186,7 @@
         "Quickselect"
       ],
       "title": "Kth Largest Element in an Array",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "236": {
       "attempts": 1,
@@ -208,7 +208,7 @@
         "Lowest Common Ancestor"
       ],
       "title": "Lowest Common Ancestor of a Binary Tree",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "283": {
       "attempts": 1,
@@ -227,7 +227,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "516": {
       "attempts": 1,
@@ -246,7 +246,7 @@
         "Dynamic Programming"
       ],
       "title": "Longest Palindromic Subsequence",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "560": {
       "attempts": 1,
@@ -266,7 +266,7 @@
         "Prefix Sum"
       ],
       "title": "Subarray Sum Equals K",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "583": {
       "attempts": 1,
@@ -286,7 +286,7 @@
         "Longest Common Subsequence"
       ],
       "title": "Delete Operation for Two Strings",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "1092": {
       "attempts": 1,
@@ -306,7 +306,7 @@
         "Longest Common Subsequence"
       ],
       "title": "Shortest Common Supersequence ",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "1143": {
       "attempts": 1,
@@ -326,7 +326,7 @@
         "Longest Common Subsequence"
       ],
       "title": "Longest Common Subsequence",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "1267": {
       "attempts": 2,
@@ -349,7 +349,7 @@
         "Counting"
       ],
       "title": "Count Servers that Communicate",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "1312": {
       "attempts": 1,
@@ -368,7 +368,7 @@
         "Dynamic Programming"
       ],
       "title": "Minimum Insertion Steps to Make a String Palindrome",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "1385": {
       "attempts": 1,
@@ -389,7 +389,7 @@
         "Sorting"
       ],
       "title": "Find the Distance Value Between Two Arrays",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "1882": {
       "attempts": 1,
@@ -408,7 +408,7 @@
         "Heap (Priority Queue)"
       ],
       "title": "Process Tasks Using Servers",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "2124": {
       "attempts": 1,
@@ -426,7 +426,7 @@
         "String"
       ],
       "title": "Check if All A's Appears Before All B's",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "2461": {
       "attempts": 1,
@@ -446,7 +446,7 @@
         "Sliding Window"
       ],
       "title": "Maximum Sum of Distinct Subarrays With Length K",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "2567": {
       "attempts": 1,
@@ -466,7 +466,7 @@
         "Sorting"
       ],
       "title": "Minimum Score by Changing Two Elements",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "2747": {
       "attempts": 1,
@@ -487,7 +487,7 @@
         "Sorting"
       ],
       "title": "Count Zero Request Servers",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "2914": {
       "attempts": 1,
@@ -505,7 +505,7 @@
         "String"
       ],
       "title": "Minimum Number of Changes to Make Binary String Beautiful",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "3105": {
       "attempts": 3,
@@ -523,7 +523,7 @@
         "Array"
       ],
       "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
-      "at": 1796101030968
+      "at": 1796101030972
     },
     "3360": {
       "attempts": 1,
@@ -542,7 +542,7 @@
         "Simulation"
       ],
       "title": "Stone Removal Game",
-      "at": 1796101030968
+      "at": 1796101030972
     }
   },
   "achievements": {
