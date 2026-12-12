@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797061549842,
+  "updatedAt": 1797061848876,
   "devices": {
     "856175f6-00d2-4124-8c09-daff8a58a46e": {
-      "lastSeen": 1797061548217
+      "lastSeen": 1797061848243
     }
   },
   "problems": {
@@ -26,7 +26,7 @@
         "Manacher"
       ],
       "title": "Longest Palindromic Substring",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "33": {
       "attempts": 2,
@@ -45,7 +45,7 @@
         "Binary Search"
       ],
       "title": "Search in Rotated Sorted Array",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "44": {
       "attempts": 3,
@@ -66,7 +66,7 @@
         "Recursion"
       ],
       "title": "Wildcard Matching",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "45": {
       "attempts": 1,
@@ -86,7 +86,7 @@
         "Greedy"
       ],
       "title": "Jump Game II",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "46": {
       "date": "2026-12-01",
@@ -95,7 +95,7 @@
       "language": "Java",
       "number": 46,
       "title": "Permutations",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "72": {
       "attempts": 1,
@@ -114,7 +114,7 @@
         "Dynamic Programming"
       ],
       "title": "Edit Distance",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "78": {
       "attempts": 1,
@@ -134,7 +134,7 @@
         "Bit Manipulation"
       ],
       "title": "Subsets",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "104": {
       "attempts": 1,
@@ -155,7 +155,7 @@
         "Binary Tree"
       ],
       "title": "Maximum Depth of Binary Tree",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "115": {
       "attempts": 1,
@@ -174,7 +174,7 @@
         "Dynamic Programming"
       ],
       "title": "Distinct Subsequences",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "128": {
       "attempts": 2,
@@ -194,7 +194,7 @@
         "Union-Find"
       ],
       "title": "Longest Consecutive Sequence",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "215": {
       "attempts": 1,
@@ -216,7 +216,7 @@
         "Quickselect"
       ],
       "title": "Kth Largest Element in an Array",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "236": {
       "attempts": 1,
@@ -238,7 +238,7 @@
         "Lowest Common Ancestor"
       ],
       "title": "Lowest Common Ancestor of a Binary Tree",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "283": {
       "attempts": 1,
@@ -257,7 +257,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "516": {
       "attempts": 1,
@@ -276,7 +276,7 @@
         "Dynamic Programming"
       ],
       "title": "Longest Palindromic Subsequence",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "560": {
       "attempts": 1,
@@ -296,7 +296,7 @@
         "Prefix Sum"
       ],
       "title": "Subarray Sum Equals K",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "583": {
       "attempts": 1,
@@ -316,7 +316,7 @@
         "Longest Common Subsequence"
       ],
       "title": "Delete Operation for Two Strings",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "1092": {
       "attempts": 1,
@@ -336,7 +336,7 @@
         "Longest Common Subsequence"
       ],
       "title": "Shortest Common Supersequence ",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "1143": {
       "attempts": 1,
@@ -356,7 +356,7 @@
         "Longest Common Subsequence"
       ],
       "title": "Longest Common Subsequence",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "1267": {
       "attempts": 2,
@@ -379,7 +379,7 @@
         "Counting"
       ],
       "title": "Count Servers that Communicate",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "1312": {
       "attempts": 1,
@@ -398,7 +398,7 @@
         "Dynamic Programming"
       ],
       "title": "Minimum Insertion Steps to Make a String Palindrome",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "1385": {
       "attempts": 1,
@@ -419,7 +419,7 @@
         "Sorting"
       ],
       "title": "Find the Distance Value Between Two Arrays",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "1882": {
       "attempts": 1,
@@ -438,7 +438,7 @@
         "Heap (Priority Queue)"
       ],
       "title": "Process Tasks Using Servers",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "2086": {
       "attempts": 1,
@@ -458,7 +458,7 @@
         "Greedy"
       ],
       "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "2124": {
       "attempts": 1,
@@ -476,7 +476,7 @@
         "String"
       ],
       "title": "Check if All A's Appears Before All B's",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "2461": {
       "attempts": 1,
@@ -496,7 +496,7 @@
         "Sliding Window"
       ],
       "title": "Maximum Sum of Distinct Subarrays With Length K",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "2567": {
       "attempts": 1,
@@ -516,7 +516,7 @@
         "Sorting"
       ],
       "title": "Minimum Score by Changing Two Elements",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "2747": {
       "attempts": 1,
@@ -537,7 +537,7 @@
         "Sorting"
       ],
       "title": "Count Zero Request Servers",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "2914": {
       "attempts": 1,
@@ -555,7 +555,7 @@
         "String"
       ],
       "title": "Minimum Number of Changes to Make Binary String Beautiful",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "3105": {
       "attempts": 3,
@@ -573,7 +573,7 @@
         "Array"
       ],
       "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
-      "at": 1797061548217
+      "at": 1797061848243
     },
     "3360": {
       "attempts": 1,
@@ -592,7 +592,7 @@
         "Simulation"
       ],
       "title": "Stone Removal Game",
-      "at": 1797061548217
+      "at": 1797061848243
     }
   },
   "achievements": {
