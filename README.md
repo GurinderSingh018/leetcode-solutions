@@ -42,7 +42,7 @@
 | 215 | [Kth Largest Element in an Array](problems/0215-Kth-Largest-Element-in-an-Array) | 🟧 Medium | `Java` | 2026-11-22 |
 | 236 | [Lowest Common Ancestor of a Binary Tree](problems/0236-Lowest-Common-Ancestor-of-a-Binary-Tree) | 🟧 Medium | `Java` | 2026-12-01 |
 | 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Java` | 2026-11-21 |
-| 300 | [Longest Increasing Subsequence](problems/0300-Longest-Increasing-Subsequence) | 🟧 Medium | `Java` | 2026-12-21 |
+| 300 | [Longest Increasing Subsequence](problems/0300-Longest-Increasing-Subsequence) | 🟧 Medium | `Java` | 2026-12-22 |
 | 516 | [Longest Palindromic Subsequence](problems/0516-Longest-Palindromic-Subsequence) | 🟧 Medium | `Java` | 2026-11-07 |
 | 560 | [Subarray Sum Equals K](problems/0560-Subarray-Sum-Equals-K) | 🟧 Medium | `Java` | 2026-11-22 |
 | 583 | [Delete Operation for Two Strings](problems/0583-Delete-Operation-for-Two-Strings) | 🟧 Medium | `Java` | 2026-11-09 |
